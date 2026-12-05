@@ -1,0 +1,40 @@
+Demo: scanning bundled sample data (dry run)
+Scanned: /home/hatch/workspace/github-projects/photo-sweep/sample-data  (8 image files)
+Blur detection: NumPy fallback (opencv not installed)
+
+Exact duplicate groups: 1
+  exact duplicates:
+    photo_sharp.jpg
+    photo_sharp_copy.jpg
+Near-duplicate groups: 2
+  near-duplicates:
+    burst_001.jpg
+    burst_002.jpg
+    burst_003.jpg
+  near-duplicates:
+    photo_blurry.jpg
+    photo_near.jpg
+    photo_sharp.jpg
+    photo_sharp_copy.jpg
+Blurry photos: 4
+  Screenshot_2026-12-05-100500.png  (Laplacian variance 68.4)
+  burst_001.jpg  (Laplacian variance 12.4)
+  burst_003.jpg  (Laplacian variance 12.5)
+  photo_blurry.jpg  (Laplacian variance 2.0)
+Screenshots (heuristic): 1
+  Screenshot_2026-12-05-100500.png  (filename matches Screenshot/Screen Shot pattern; PNG format (screenshots are usually PNG); extreme aspect ratio 0.45; typical screenshot size 1080x2400; flat UI-like colours (67 distinct in 100x100 sample))
+Burst groups: 1
+  burst:
+    burst_001.jpg
+    burst_002.jpg
+    burst_003.jpg
+
+Candidates to move to trash: 6 file(s), 495.1 KB would be freed
+  - /home/hatch/workspace/github-projects/photo-sweep/sample-data/Screenshot_2026-12-05-100500.png  [blurry (Laplacian variance 68.4 < 100); screenshot (heuristic: filename matches Screenshot/Screen Shot pattern; PNG format (screenshots are usually PNG); extreme aspect ratio 0.45; typical screenshot size 1080x2400; flat UI-like colours (67 distinct in 100x100 sample))]
+  - /home/hatch/workspace/github-projects/photo-sweep/sample-data/burst_001.jpg  [blurry (Laplacian variance 12.4 < 100); burst extra (taken within 3s, kept sharpest); near-duplicate (dHash distance <= 5)]
+  - /home/hatch/workspace/github-projects/photo-sweep/sample-data/burst_003.jpg  [blurry (Laplacian variance 12.5 < 100); burst extra (taken within 3s, kept sharpest); near-duplicate (dHash distance <= 5)]
+  - /home/hatch/workspace/github-projects/photo-sweep/sample-data/photo_blurry.jpg  [blurry (Laplacian variance 2.0 < 100); near-duplicate (dHash distance <= 5)]
+  - /home/hatch/workspace/github-projects/photo-sweep/sample-data/photo_near.jpg  [near-duplicate (dHash distance <= 5)]
+  - /home/hatch/workspace/github-projects/photo-sweep/sample-data/photo_sharp_copy.jpg  [exact duplicate (SHA-256); near-duplicate (dHash distance <= 5)]
+
+DRY RUN: nothing was moved or deleted. Run with --clean --yes to move candidates to trash.

@@ -1,0 +1,6 @@
+Pillow>=10.0
+imagehash>=4.3
+numpy>=1.24
+# opencv-python is OPTIONAL: blur detection uses it when installed and
+# falls back to a pure NumPy Laplacian otherwise. Uncomment to use it:
+# opencv-python-headless>=4.8

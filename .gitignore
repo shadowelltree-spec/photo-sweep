@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+*.egg
+
+# photo-sweep trash folders created during real clean runs
+.photo-sweep-trash/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
